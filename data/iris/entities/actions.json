@@ -373625,12 +373625,12 @@
     "slug": "ste0018",
     "type": "IdleActionDefinitionSO",
     "names": {
-      "en": "Iron Apprentice",
-      "ko": "철공소 소년",
-      "ja": "鉄工所の少年",
-      "es": "Aprendiz de hierro",
-      "zh-Hans": "铁工坊学徒",
-      "zh-Hant": "鐵工坊學徒"
+      "en": "Forge Apprentice",
+      "ko": "대장간 견습공",
+      "ja": "鍛冶場の見習い",
+      "es": "Aprendiz de forja",
+      "zh-Hans": "锻造工坊学徒",
+      "zh-Hant": "鍛造工坊學徒"
     },
     "descriptions": {
       "en": "",

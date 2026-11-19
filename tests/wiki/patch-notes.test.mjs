@@ -7,9 +7,10 @@ import { loadWiki } from '../../scripts/wiki/model.mjs';
 test('patch notes replace systems in all published routes, navigation and search', async () => {
   const wiki = await loadWiki();
   const notes = wiki.groups['patch-notes'];
-  assert.equal(notes.length, 28);
   assert.equal(notes[0].data.version, wiki.manifest.release);
   assert.equal(notes.at(-1).data.version, '0.34');
+  const versionList = wiki.gameStrings.get('en')['PatchNotes/PATCH_NOTES_VERSION_LIST'];
+  assert.deepEqual(notes.map(note => note.data.version), versionList.split('|'));
   assert.equal(wiki.navigationKinds.at(-1), 'patch-notes');
   assert.ok(!wiki.pages.some(p => /\/(systems|rules)\//.test(p.url)));
   for (const locale of wiki.manifest.locales) {

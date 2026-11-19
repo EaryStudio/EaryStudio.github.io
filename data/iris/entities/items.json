@@ -22304,7 +22304,7 @@
           },
           {
             "item": {
-              "ref": "items:sei0004"
+              "ref": "items:sei0005"
             },
             "quantityRange": [
               1,
@@ -22487,12 +22487,12 @@
         }
       },
       {
-        "target": "items:sei0004",
+        "target": "items:sei0005",
         "field": "data.rewards.entries[6].item",
         "role": "rewards",
         "context": {
           "item": {
-            "ref": "items:sei0004"
+            "ref": "items:sei0005"
           },
           "quantityRange": [
             1,
@@ -25287,12 +25287,12 @@
     "slug": "chests0018",
     "type": "ChestItemDefinition",
     "names": {
-      "en": "Iron Apprentice Pouch",
-      "ko": "철공소 소년의 주머니",
-      "ja": "鉄工所の少年のポーチ",
-      "es": "Saco aprendiz de hierro",
-      "zh-Hans": "铁工坊学徒的小袋",
-      "zh-Hant": "鐵工坊學徒的小袋"
+      "en": "Forge Apprentice’s Pouch",
+      "ko": "대장간 견습공의 주머니",
+      "ja": "鍛冶場の見習いのポーチ",
+      "es": "Saco del aprendiz de forja",
+      "zh-Hans": "锻造工坊学徒的小袋",
+      "zh-Hant": "鍛造工坊學徒的小袋"
     },
     "descriptions": {
       "en": "",

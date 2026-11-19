@@ -4,9 +4,7 @@ import { loadWiki } from '../../scripts/wiki/model.mjs';
 
 test('0.61 preserves all six release entries and five sections in every game locale', async () => {
   const w = await loadWiki(), patch = w.ids.get('patch-notes:0.61');
-  assert.equal(w.manifest.release, '0.61');
-  assert.equal(w.manifest.sourceRevision, '012dfc01d311534264970424f8f958512cca9137');
-  assert.equal(patch.data.order, 0);
+  assert.equal(patch?.data.version, '0.61');
   assert.deepEqual(patch.data.fallbackLocales, []);
   for (const locale of w.manifest.locales) {
     const body = patch.data.bodies[locale];

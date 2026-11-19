@@ -42,7 +42,7 @@ const assert = require('node:assert/strict');
     await page.screenshot({ path: 'reports/patch-notes-mobile.png', fullPage: true });
     const noJs = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 320, height: 800 } });
     const staticPage = await noJs.newPage();
-    await staticPage.goto('http://127.0.0.1:8088/iris/wiki/ko/patch-notes/0.56/');
+    await staticPage.goto(`http://127.0.0.1:8088/iris/wiki/ko/patch-notes/${latest.slug}/`);
     assert.equal(await staticPage.locator('.patch-body').textContent(), latest.data.bodies.ko);
     assert.ok(await staticPage.locator('.patch-body').isVisible());
     await noJs.close();
