@@ -150,6 +150,11 @@ PC 출시 전 초기 설정은 다음과 같이 유지합니다. 이번 사이�
 }
 ```
 
+### 1.00 세이브 전송
+
+2026-11-30에 위키 1.00과 Android↔Steam 정식판 수동 전송 공개를 승인했습니다.
+일반 설정은 `manualTransferEnabled=true`, `manualTransferMaintenance=false`, `configVersion=1`입니다.
+
 ### 출시 및 공개 확인
 
 - [ ] PC 정식 출시 전에는 `iris-transfer.json`의 `manualTransferEnabled=false`를 유지합니다.
@@ -365,7 +370,7 @@ Client approval and website association do not enable public Cross Save themselv
 
 ## Iris’s Idle Log wiki
 
-The six-language wiki (release 0.62) is generated with Eleventy. See
+The six-language wiki (release 1.00) is generated with Eleventy. See
 [wiki maintenance](docs/wiki-maintenance.md) for export/import, validation, preview,
 publication review and rollback. Use Node.js 24 and `npm ci`, then `npm run verify`.
 The game repository remains separate; this repository commits only its approved

@@ -6,10 +6,10 @@ navigation. Every content route is an actual `index.html` and remains readable
 without JavaScript. The first snapshot is game release **0.56**, revision
 `fd02bba2d2e4e677e39a0334461c3a9d61d5f0ee`.
 
-The current snapshot is **0.62**, revision
-`df2d23847aa11297f0e4a54280f0a6dda6a7e49f`; see the
-[0.62 update record](wiki-release-0.62.md) for the source changes and checks.
-The approved snapshot is deployed through the existing Pages workflow.
+The current snapshot is **1.00**, revision
+`b6d3dfbf00f5e579fb4cca0761c8f4302b644746`; see the
+[1.00 update record](wiki-release-1.00.md) for the source changes and checks.
+The developer authorized publication of 1.00 and activation of manual save transfer on 2026-11-30.
 
 ## Local workflow
 
