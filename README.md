@@ -49,12 +49,10 @@ Main content and metadata: `index.html`. Styles: `css/site.css`. Not-found page:
 `config/iris-transfer.json` (production), `config/iris-transfer-qa.json` (internal QA).
 The legacy `iris.json` / `iris-qa.json` flags do not control the manual transfer release.
 
-Steam was rechecked on September 18, 2026: **not yet available**, planned Q4 2026.
-Use **Wishlist on Steam** now; recheck before publication and use **View on Steam**
-after release. Do not advertise Cross Save before its separate release gates pass.
+The game is available on Steam. Use **View on Steam** for the homepage store link. Do not advertise Cross Save before its separate release gates pass.
 
 The [Google Play developer page](https://play.google.com/store/apps/dev?id=9073169014574442680)
-listed Iris and three other games on that date. Their package IDs were discovered
+listed Iris and three other games on September 18, 2026. Their package IDs were discovered
 from that page, not guessed:
 
 | Game | Package |
