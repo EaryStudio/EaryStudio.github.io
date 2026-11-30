@@ -68,6 +68,31 @@ test('stealth probabilities and expedition durations retain their input conditio
  const html=renderData(expedition,'ko',w);assert.match(html,/지역 별 수/);assert.match(html,/<td>2<\/td>/);assert.match(html,/<td>3<\/td>/);
  assert.ok(!html.includes('<dt>기본 시간</dt>'),'raw fallback time must not contradict the star-dependent durations');
 });
+test('Stealth formula on skill and target pages agrees with every exported chance', async () => {
+ const w = await loaded;
+ const skill = w.ids.get('skills:life.stealth');
+ const { ranks, levels } = skill.data.special;
+ assert.deepEqual(ranks.map(r => r.bonus), ranks.map((_, index) => index * 5));
+ assert.ok(levels.every(row => row.bonus === Math.max(0, row.level - 1)));
+ for (const action of w.groups.actions.filter(a => a.data.skill?.ref === skill.wikiId)) {
+  const target = w.mergedContent.get(action.wikiId).map(id => w.ids.get(id)).find(e => e.kind === 'targets');
+  const awareness = Math.max(0, target.data.targetInsight);
+  for (const row of action.data.special.chances) {
+   row.chances.forEach((chance, index) => {
+    const expected = Math.max(0, Math.min(1, 0.5 + (row.dexterity + ranks[index].bonus - awareness) / 120));
+    assert.ok(Math.abs(chance - expected) < 1e-6, action.wikiId);
+   });
+  }
+  for (const locale of w.manifest.locales) {
+   const html = renderSpecial(action, locale, w);
+   assert.match(html, /× 100% ÷ 120/);
+   assert.ok(html.includes(`${target.names[locale]} · ${w.dictionaries[locale].terms.targetInsight}: ${awareness}`));
+  }
+ }
+ for (const locale of w.manifest.locales) {
+  assert.match(renderSpecial(skill, locale, w), /× 100% ÷ 120/);
+ }
+});
 test('special action information is statically readable in all six languages without resurrecting system pages',async()=>{
  const w=await loaded;
  for(const locale of w.manifest.locales){

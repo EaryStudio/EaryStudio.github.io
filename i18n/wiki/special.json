@@ -218,7 +218,7 @@
   "effectiveDexterity": [
     "Dexterity + Stealth level bonus",
     "손재주 + 절도 레벨 보너스",
-    "器用さ＋窃盗レベルボーナス",
+    "器用度＋窃盗レベルボーナス",
     "Destreza + bono de nivel de hurto",
     "灵巧＋偷窃等级加成",
     "靈巧＋偷竊等級加成"
@@ -306,7 +306,7 @@
   "dexterityBonus": [
     "Dexterity bonus",
     "손재주 보너스",
-    "器用さボーナス",
+    "器用度ボーナス",
     "Bonificación de destreza",
     "灵巧加成",
     "靈巧加成"
@@ -334,5 +334,37 @@
     "Multiplicador de conversión por rango",
     "熟练度换算倍率",
     "熟練度換算倍率"
+  ],
+  "rankBonus": [
+    "Action rank bonus",
+    "액션 랭크 보너스",
+    "アクションランクボーナス",
+    "Bono de rango de la acción",
+    "动作等阶加成",
+    "動作等階加成"
+  ],
+  "stealthDifference": [
+    "Dexterity incl. bonuses − target awareness",
+    "보너스 포함 손재주 − 대상 통찰력",
+    "ボーナス込みの器用度 − 対象の洞察力",
+    "Destreza con bonos − percepción del objetivo",
+    "含加成的灵巧 − 目标洞察力",
+    "含加成的靈巧 − 目標洞察力"
+  ],
+  "stealthLevelSummary": [
+    "+1 Dexterity per level after level 1",
+    "2레벨부터 레벨당 손재주 +1",
+    "レベル2から1レベルごとに器用度 +1",
+    "+1 de destreza por nivel a partir del nivel 2",
+    "从2级起，每级灵巧 +1",
+    "從2級起，每級靈巧 +1"
+  ],
+  "stealthRankSummary": [
+    "+5 Dexterity per rank (F +0 → SSS +40)",
+    "랭크당 손재주 +5 (F +0 → SSS +40)",
+    "1ランクごとに器用度 +5（F +0 → SSS +40）",
+    "+5 de destreza por rango (F +0 → SSS +40)",
+    "每升一阶灵巧 +5（F +0 → SSS +40）",
+    "每升一階靈巧 +5（F +0 → SSS +40）"
   ]
 }

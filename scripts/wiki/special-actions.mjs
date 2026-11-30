@@ -100,9 +100,18 @@ export function renderSpecial(e,l,w){
  }
  if(skill==='skills:life.stealth'&&s){
   const common=w.ids.get(skill).data.special;if(!common?.ranks)throw new Error('Missing stealth ranks');
+  const awareness = term('targetInsight',l,w);
+  const target = (w.mergedContent.get(e.wikiId) ?? []).map(id => w.ids.get(id)).find(record => record.kind === 'targets');
+  const formula = `${t('successChance')} = 50% + (${t('effectiveDexterity')} + ${t('rankBonus')} − ${awareness}) × 100% ÷ 120`;
+  const targetValue = target ? `<p>${escape(plain(target.names[l]))} · ${escape(awareness)}: ${n(Math.max(0,target.data.targetInsight))}</p>` : '';
+  const samples = s.chances ? table([t('effectiveDexterity'),...ranks],s.chances.map(r=>[n(r.dexterity),...r.chances.map(pct)])) : '';
+  const thresholds = table([t('stealthDifference'), t('successChance')], [['≤ −60', '0%'], ['0', '50%'], ['≥ +60', '100%']]);
+  const bonuses = [[t('levelBonus'), t('stealthLevelSummary')], [t('rankBonus'), t('stealthRankSummary')]];
+  const labelSeparator = ['ja', 'zh-Hans', 'zh-Hant'].includes(l) ? '：' : ': ';
+  const bonusList = bonuses.map(([label, value]) => `<li><strong>${escape(label)}</strong>${labelSeparator}${escape(value)}</li>`).join('');
+  html+=box(t('successChance'),targetValue+thresholds+`<ul>${bonusList}</ul><p><strong>${escape(formula)}</strong></p>`+samples);
   html+=box(t('rank'),table([t('rank'),t('dexterityBonus'),t('failureWait')],common.ranks.map(r=>[r.rank,n(r.bonus),sec(r.seconds)])));
   html+=box(t('levelBonus'),fold(ui.fields.level,table([ui.fields.level,t('dexterityBonus')],common.levels.map(r=>[n(r.level),n(r.bonus)]))));
-  if(s.chances)html+=box(t('successChance'),table([t('effectiveDexterity'),...ranks],s.chances.map(r=>[n(r.dexterity),...r.chances.map(pct)])));
  }
  for(const b of e.data.bindings??[]){
   if(b.$type==='CartographyAreaBindingSO'){
