@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "1.01",
-  "sourceRevision": "c5882b96589df76388222b5e004debd2cba74230",
+  "release": "1.02",
+  "sourceRevision": "237a234b864f461e574bf0179db893983c1ee7ea",
   "exporterVersion": "1.4.1",
   "exporterHash": "81312cb44a52c92dacba57ea512d664c6683039eae95dab37e5ecd4813e3550c",
   "locales": [
@@ -12,8 +12,8 @@
     "zh-Hans",
     "zh-Hant"
   ],
-  "entityCount": 3211,
-  "publicationHash": "56a65839947a695fcd1ab8aacf00e9d0e3e2a00f071becd1f8d8125fe3d9ec14",
+  "entityCount": 3212,
+  "publicationHash": "ae6e7c81225eba1abf107c23e27f47853084c9228fee5b13a3bb11a5b857c406",
   "files": {
     "assets/000deb1b38a56b120d936526.png": "000deb1b38a56b120d936526ccb4f2adafdef6e17807f1f7c1a099737f7ebbb3",
     "assets/001ed598c59cd296ef654d5c.png": "001ed598c59cd296ef654d5c03f5fe4f8e1212171a4b831446042398aa909ade",
@@ -1473,7 +1473,7 @@
     "entities/museum.json": "584333a6eb9e97aa1cb5357f313e703588da3b27be5cf201ba26c032e6b333be",
     "entities/objectives.json": "5f40c36d448de88957ce724f4a5a06825d1e3c35581a3a20262ab87f3108b83a",
     "entities/offers.json": "dd30a47579740601403bc3e66590a48f1bc1b2812528a7c6581e00543e8cc6f5",
-    "entities/patch-notes.json": "9fae3ba18e11af3c6bb3bbff65c07fa93420d38b8ac18846a88cccd0a98db67b",
+    "entities/patch-notes.json": "5eb7592693591171b137ce3920d49efe0a23b70021358f53d27a9ea86fa92d4a",
     "entities/recipes.json": "573ccf18031ebb97d46f61c770bcfc9b766911eea9939a762c9a965bd8a7d2e7",
     "entities/rules.json": "17ef7de2da8ed10f0628ade96d471b8c48e1d9f342d8d77be273a11df5a5d0e9",
     "entities/shops.json": "b02e390ac7201ca657c94b74793334752768e17e99b10cefcb8225c2f8d4be74",
@@ -1483,12 +1483,12 @@
     "entities/stats.json": "3bca8993e321d41a14b4e62c94a5bd2598ffdb1cbd85ce1a3c664c0ae605471b",
     "entities/systems.json": "d4fcc04eb6d2941f574e51ee2cdd0658f64d5da47125e77d99723273451a4e69",
     "entities/targets.json": "1b3b3a9292460897811ad2b5fd25fe5e4cdde266622a5dfe582f0d755fc208a7",
-    "locales/en.json": "701cce7a8eed51b78f670c709b4d858e066456895b675c7081d71a90111f6b24",
-    "locales/es.json": "b83191558ab237d392a216ce50614824827b5d027bffd3a5010abc5141c2c921",
-    "locales/ja.json": "7b7b2fec2d7c3d354abed025bad48fa32c3c1c2abf96607074772785d51fea6c",
-    "locales/ko.json": "378010718b655632fc82eb3ddd0b63be86f03d60519d63e3c32cfa6348d5d113",
-    "locales/zh-Hans.json": "0f48d12644a8660847542d9bf49ee76c9fef0c0c80bb0d2a59fe41e6b25fd206",
-    "locales/zh-Hant.json": "51d2640d53909aa4d668df23142f08c9a0de0cdcc71927c18969e8d944f8f738",
+    "locales/en.json": "7112ad9b030ab6f928a440eb7407117fd1e9794713465bfe583187e5635d719b",
+    "locales/es.json": "ce2b7ef4ae1e55f6e3db7c3d5077bef7d604c46be79365c20aa94d8591a2d65e",
+    "locales/ja.json": "efb6205a8d3e0aa1cb69bcbdddb8d6001742d69b4dafdd1a9ec05b0ec4b02925",
+    "locales/ko.json": "533818343cb56ebd22cf5bcfe1cea5aea788e52df23c63bbd75cf969ab1c985d",
+    "locales/zh-Hans.json": "7a79fd15e1893725ba7cb878daf629bdca9300670ba80ad8755bb2b90c4ee14a",
+    "locales/zh-Hant.json": "0ab4430137bb080dcacdc1e0be19440e010feda63a63e9539e6ccc2a3bf26f01",
     "schema/entity.schema.json": "5beb917cea7f4639a0b92ab9b3661da11badcf7cd2f685bd7e8662b6c06624eb"
   }
 }
