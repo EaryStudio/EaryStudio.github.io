@@ -131376,10 +131376,11 @@
       "fallbackLocales": [],
       "museumCategory": "type:Ticket",
       "slotPurchaseLimit": {
-        "maximumSlots": 450,
+        "maximumSlots": 600,
         "slotsPerTicket": 1,
         "ownedTicketsCountTowardLimit": true,
-        "purchaseOnlyRestriction": true
+        "purchaseOnlyRestriction": true,
+        "startingSlots": 90
       }
     },
     "relations": [],
@@ -131498,7 +131499,8 @@
         "maximumSlots": 18,
         "slotsPerTicket": 1,
         "ownedTicketsCountTowardLimit": true,
-        "purchaseOnlyRestriction": true
+        "purchaseOnlyRestriction": true,
+        "startingSlots": 6
       }
     },
     "relations": [],

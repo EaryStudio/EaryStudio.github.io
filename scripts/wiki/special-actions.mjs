@@ -38,7 +38,11 @@ export function renderSpecial(e,l,w){
  if(e.kind==='skills'&&['skills:life.enchanting','skills:life.cartography','skills:life.meditation','skills:life.rest','skills:life.expedition'].includes(skill)){
   const actions=(w.skillActions.get(e.wikiId)??[]).map(id=>w.ids.get(id)).filter(x=>x.kind==='actions');
   if(['skills:life.cartography','skills:life.expedition'].includes(skill))return '';
-  if(skill==='skills:life.rest')return actions.map(a=>box(a.names[l],valueHtml(a.data.bindings?.[0]?.configByRank,l,w,'configByRank'))).join('');
+  if(skill==='skills:life.rest')return actions.map(a=>{
+   const {baseDurationSeconds,skillExpPerRest,proficiencyExpPerRest}=a.data;
+   return box(a.names[l],valueHtml({baseDurationSeconds,skillExpPerRest,proficiencyExpPerRest},l,w)+
+    valueHtml(a.data.bindings?.[0]?.configByRank,l,w,'configByRank'));
+  }).join('');
   return actions.filter(a=>a.gameId!=='ECT0004').map(a=>box(a.names[l],ref(a.wikiId)+fold(ui.terms.details,renderSpecial(a,l,w)))).join('');
  }
  if(skill==='skills:life.enchanting'){

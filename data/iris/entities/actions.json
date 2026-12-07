@@ -308995,7 +308995,7 @@
       "skill": {
         "ref": "skills:life.rest"
       },
-      "baseDurationSeconds": 1800.0,
+      "baseDurationSeconds": 600.0,
       "allowQueue": true,
       "isRepeatable": true,
       "actionSpeedMultiplier": 1.0,
@@ -309005,7 +309005,7 @@
       "inputCosts": [],
       "toolRequirements": [],
       "extraConditions": [],
-      "baseSkillExpGained": 400,
+      "baseSkillExpGained": 66,
       "skillExpBonusPercent": 300,
       "rewardTable": null,
       "onStartEffects": [],
@@ -309063,71 +309063,73 @@
           "configByRank": [
             {
               "rank": "F",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 5.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             },
             {
               "rank": "E",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 6.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             },
             {
               "rank": "D",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 7.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             },
             {
               "rank": "C",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 8.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             },
             {
               "rank": "B",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 9.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             },
             {
               "rank": "A",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 10.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             },
             {
               "rank": "S",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 11.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             },
             {
               "rank": "SS",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 12.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             },
             {
               "rank": "SSS",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 15.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             }
           ],
           "$type": "RestActionEffectBindingSO"
         }
-      ]
+      ],
+      "skillExpPerRest": 264,
+      "proficiencyExpPerRest": 13
     },
     "relations": [
       {
@@ -309138,7 +309140,7 @@
           "skill": {
             "ref": "skills:life.rest"
           },
-          "baseDurationSeconds": 1800.0,
+          "baseDurationSeconds": 600.0,
           "allowQueue": true,
           "isRepeatable": true,
           "actionSpeedMultiplier": 1.0,
@@ -309148,7 +309150,7 @@
           "inputCosts": [],
           "toolRequirements": [],
           "extraConditions": [],
-          "baseSkillExpGained": 400,
+          "baseSkillExpGained": 66,
           "skillExpBonusPercent": 300,
           "rewardTable": null,
           "onStartEffects": [],
@@ -309206,71 +309208,73 @@
               "configByRank": [
                 {
                   "rank": "F",
-                  "autoRestTriggerSeconds": 3600.0,
+                  "autoRestTriggerSeconds": 300.0,
                   "globalSkillSpeedPercent": 5.0,
-                  "buffDurationSeconds": 1800.0,
+                  "buffDurationSeconds": 600.0,
                   "$type": "AutoRestByRank"
                 },
                 {
                   "rank": "E",
-                  "autoRestTriggerSeconds": 3600.0,
+                  "autoRestTriggerSeconds": 300.0,
                   "globalSkillSpeedPercent": 6.0,
-                  "buffDurationSeconds": 1800.0,
+                  "buffDurationSeconds": 600.0,
                   "$type": "AutoRestByRank"
                 },
                 {
                   "rank": "D",
-                  "autoRestTriggerSeconds": 3600.0,
+                  "autoRestTriggerSeconds": 300.0,
                   "globalSkillSpeedPercent": 7.0,
-                  "buffDurationSeconds": 1800.0,
+                  "buffDurationSeconds": 600.0,
                   "$type": "AutoRestByRank"
                 },
                 {
                   "rank": "C",
-                  "autoRestTriggerSeconds": 3600.0,
+                  "autoRestTriggerSeconds": 300.0,
                   "globalSkillSpeedPercent": 8.0,
-                  "buffDurationSeconds": 1800.0,
+                  "buffDurationSeconds": 600.0,
                   "$type": "AutoRestByRank"
                 },
                 {
                   "rank": "B",
-                  "autoRestTriggerSeconds": 3600.0,
+                  "autoRestTriggerSeconds": 300.0,
                   "globalSkillSpeedPercent": 9.0,
-                  "buffDurationSeconds": 1800.0,
+                  "buffDurationSeconds": 600.0,
                   "$type": "AutoRestByRank"
                 },
                 {
                   "rank": "A",
-                  "autoRestTriggerSeconds": 3600.0,
+                  "autoRestTriggerSeconds": 300.0,
                   "globalSkillSpeedPercent": 10.0,
-                  "buffDurationSeconds": 1800.0,
+                  "buffDurationSeconds": 600.0,
                   "$type": "AutoRestByRank"
                 },
                 {
                   "rank": "S",
-                  "autoRestTriggerSeconds": 3600.0,
+                  "autoRestTriggerSeconds": 300.0,
                   "globalSkillSpeedPercent": 11.0,
-                  "buffDurationSeconds": 1800.0,
+                  "buffDurationSeconds": 600.0,
                   "$type": "AutoRestByRank"
                 },
                 {
                   "rank": "SS",
-                  "autoRestTriggerSeconds": 3600.0,
+                  "autoRestTriggerSeconds": 300.0,
                   "globalSkillSpeedPercent": 12.0,
-                  "buffDurationSeconds": 1800.0,
+                  "buffDurationSeconds": 600.0,
                   "$type": "AutoRestByRank"
                 },
                 {
                   "rank": "SSS",
-                  "autoRestTriggerSeconds": 3600.0,
+                  "autoRestTriggerSeconds": 300.0,
                   "globalSkillSpeedPercent": 15.0,
-                  "buffDurationSeconds": 1800.0,
+                  "buffDurationSeconds": 600.0,
                   "$type": "AutoRestByRank"
                 }
               ],
               "$type": "RestActionEffectBindingSO"
             }
-          ]
+          ],
+          "skillExpPerRest": 264,
+          "proficiencyExpPerRest": 13
         }
       },
       {
@@ -309282,65 +309286,65 @@
           "configByRank": [
             {
               "rank": "F",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 5.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             },
             {
               "rank": "E",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 6.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             },
             {
               "rank": "D",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 7.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             },
             {
               "rank": "C",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 8.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             },
             {
               "rank": "B",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 9.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             },
             {
               "rank": "A",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 10.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             },
             {
               "rank": "S",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 11.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             },
             {
               "rank": "SS",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 12.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             },
             {
               "rank": "SSS",
-              "autoRestTriggerSeconds": 3600.0,
+              "autoRestTriggerSeconds": 300.0,
               "globalSkillSpeedPercent": 15.0,
-              "buffDurationSeconds": 1800.0,
+              "buffDurationSeconds": 600.0,
               "$type": "AutoRestByRank"
             }
           ],

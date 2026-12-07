@@ -368,7 +368,7 @@ Client approval and website association do not enable public Cross Save themselv
 
 ## Iris’s Idle Log wiki
 
-The six-language wiki (release 1.02) is generated with Eleventy. See
+The six-language wiki (release 1.03) is generated with Eleventy. See
 [wiki maintenance](docs/wiki-maintenance.md) for export/import, validation, preview,
 publication review and rollback. Use Node.js 24 and `npm ci`, then `npm run verify`.
 The game repository remains separate; this repository commits only its approved

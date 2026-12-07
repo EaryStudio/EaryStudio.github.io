@@ -3979,10 +3979,11 @@
       },
       "fallbackLocales": [],
       "slotPurchaseLimit": {
-        "maximumSlots": 450,
+        "maximumSlots": 600,
         "slotsPerTicket": 1,
         "ownedTicketsCountTowardLimit": true,
-        "purchaseOnlyRestriction": true
+        "purchaseOnlyRestriction": true,
+        "startingSlots": 90
       }
     },
     "relations": [
@@ -4054,10 +4055,11 @@
           },
           "fallbackLocales": [],
           "slotPurchaseLimit": {
-            "maximumSlots": 450,
+            "maximumSlots": 600,
             "slotsPerTicket": 1,
             "ownedTicketsCountTowardLimit": true,
-            "purchaseOnlyRestriction": true
+            "purchaseOnlyRestriction": true,
+            "startingSlots": 90
           }
         }
       },
@@ -4129,10 +4131,11 @@
           },
           "fallbackLocales": [],
           "slotPurchaseLimit": {
-            "maximumSlots": 450,
+            "maximumSlots": 600,
             "slotsPerTicket": 1,
             "ownedTicketsCountTowardLimit": true,
-            "purchaseOnlyRestriction": true
+            "purchaseOnlyRestriction": true,
+            "startingSlots": 90
           }
         }
       }
@@ -8592,10 +8595,11 @@
       },
       "fallbackLocales": [],
       "slotPurchaseLimit": {
-        "maximumSlots": 450,
+        "maximumSlots": 600,
         "slotsPerTicket": 1,
         "ownedTicketsCountTowardLimit": true,
-        "purchaseOnlyRestriction": true
+        "purchaseOnlyRestriction": true,
+        "startingSlots": 90
       }
     },
     "relations": [
@@ -8665,10 +8669,11 @@
           },
           "fallbackLocales": [],
           "slotPurchaseLimit": {
-            "maximumSlots": 450,
+            "maximumSlots": 600,
             "slotsPerTicket": 1,
             "ownedTicketsCountTowardLimit": true,
-            "purchaseOnlyRestriction": true
+            "purchaseOnlyRestriction": true,
+            "startingSlots": 90
           }
         }
       }
@@ -8763,7 +8768,8 @@
         "maximumSlots": 18,
         "slotsPerTicket": 1,
         "ownedTicketsCountTowardLimit": true,
-        "purchaseOnlyRestriction": true
+        "purchaseOnlyRestriction": true,
+        "startingSlots": 6
       }
     },
     "relations": [
@@ -8836,7 +8842,8 @@
             "maximumSlots": 18,
             "slotsPerTicket": 1,
             "ownedTicketsCountTowardLimit": true,
-            "purchaseOnlyRestriction": true
+            "purchaseOnlyRestriction": true,
+            "startingSlots": 6
           }
         }
       }
@@ -11697,7 +11704,7 @@
         "basePrice": 500,
         "priceKind": "PurchaseCountIncrease",
         "purchasesPerStep": 5,
-        "multiplierPerStep": 1.2,
+        "multiplierPerStep": 1.13,
         "additivePerStep": 500,
         "maxPrice": 0,
         "$type": "ShopPriceDefinition"
@@ -11748,10 +11755,11 @@
       },
       "fallbackLocales": [],
       "slotPurchaseLimit": {
-        "maximumSlots": 450,
+        "maximumSlots": 600,
         "slotsPerTicket": 1,
         "ownedTicketsCountTowardLimit": true,
-        "purchaseOnlyRestriction": true
+        "purchaseOnlyRestriction": true,
+        "startingSlots": 90
       }
     },
     "relations": [
@@ -11770,7 +11778,7 @@
             "basePrice": 500,
             "priceKind": "PurchaseCountIncrease",
             "purchasesPerStep": 5,
-            "multiplierPerStep": 1.2,
+            "multiplierPerStep": 1.13,
             "additivePerStep": 500,
             "maxPrice": 0,
             "$type": "ShopPriceDefinition"
@@ -11821,10 +11829,11 @@
           },
           "fallbackLocales": [],
           "slotPurchaseLimit": {
-            "maximumSlots": 450,
+            "maximumSlots": 600,
             "slotsPerTicket": 1,
             "ownedTicketsCountTowardLimit": true,
-            "purchaseOnlyRestriction": true
+            "purchaseOnlyRestriction": true,
+            "startingSlots": 90
           }
         }
       }
@@ -11919,7 +11928,8 @@
         "maximumSlots": 18,
         "slotsPerTicket": 1,
         "ownedTicketsCountTowardLimit": true,
-        "purchaseOnlyRestriction": true
+        "purchaseOnlyRestriction": true,
+        "startingSlots": 6
       }
     },
     "relations": [
@@ -11992,7 +12002,8 @@
             "maximumSlots": 18,
             "slotsPerTicket": 1,
             "ownedTicketsCountTowardLimit": true,
-            "purchaseOnlyRestriction": true
+            "purchaseOnlyRestriction": true,
+            "startingSlots": 6
           }
         }
       }

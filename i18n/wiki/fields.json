@@ -678,5 +678,29 @@
     "El desbloqueo requiere completar el objetivo",
     "解锁技能需要完成目标",
     "解鎖技能需要完成目標"
+  ],
+  "startingSlots": [
+    "Starting slots",
+    "기본 슬롯 수",
+    "初期スロット数",
+    "Espacios iniciales",
+    "初始栏位数",
+    "初始欄位數"
+  ],
+  "skillExpPerRest": [
+    "Skill EXP per Rest (before player bonuses)",
+    "휴식 1회 스킬 경험치 (플레이어 보너스 적용 전)",
+    "休息1回のスキル経験値（プレイヤーボーナス適用前）",
+    "EXP de habilidad por descanso (antes de los bonos del jugador)",
+    "每次休息获得的技能经验（未计入玩家加成）",
+    "每次休息獲得的技能經驗（未計入玩家加成）"
+  ],
+  "proficiencyExpPerRest": [
+    "Proficiency EXP per Rest (before player bonuses)",
+    "휴식 1회 숙련도 경험치 (플레이어 보너스 적용 전)",
+    "休息1回の熟練度経験値（プレイヤーボーナス適用前）",
+    "EXP de dominio por descanso (antes de los bonos del jugador)",
+    "每次休息获得的熟练度经验（未计入玩家加成）",
+    "每次休息獲得的熟練度經驗（未計入玩家加成）"
   ]
 }

@@ -7,9 +7,9 @@ test('slot-ticket policy introduced in 0.57 exports the three purchase caps with
   const w=await loadWiki();
   const affected=w.entities.filter(e=>e.kind==='items'&&e.data.slotPurchaseLimit);
   assert.deepEqual(affected.map(e=>e.wikiId).sort(),['items:ticket0001','items:ticket0002','items:ticket0003']);
-  for(const [id,cap] of [['ticket0001',450],['ticket0002',18],['ticket0003',9]]) {
+  for(const [id,cap,initial] of [['ticket0001',600,90],['ticket0002',18,6],['ticket0003',9]]) {
     const item=w.ids.get(`items:${id}`),limit=item.data.slotPurchaseLimit;
-    assert.deepEqual(limit,{maximumSlots:cap,slotsPerTicket:1,ownedTicketsCountTowardLimit:true,purchaseOnlyRestriction:true});
+    assert.deepEqual(limit,{maximumSlots:cap,...(initial===undefined?{}:{startingSlots:initial}),slotsPerTicket:1,ownedTicketsCountTowardLimit:true,purchaseOnlyRestriction:true});
     const offers=w.entities.filter(e=>e.kind==='offers'&&e.data.item?.ref===item.wikiId);
     assert.ok(offers.length>0);
     for(const offer of offers)assert.deepEqual(offer.data.slotPurchaseLimit,limit);
