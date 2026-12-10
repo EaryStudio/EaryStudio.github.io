@@ -4,7 +4,7 @@ import { loadWiki } from '../../scripts/wiki/model.mjs';
 
 const loaded = loadWiki();
 
-for (const [version, noteCount] of [['1.00', 2], ['1.01', 2], ['1.02', 2], ['1.03', 25]]) {
+for (const [version, noteCount] of [['1.00', 2], ['1.01', 2], ['1.02', 2], ['1.03', 25], ['1.04', 17]]) {
   test(`${version} keeps its game-authored notes and its historical URL in every locale`, async () => {
     const wiki = await loaded;
     const patch = wiki.ids.get(`patch-notes:${version}`);
